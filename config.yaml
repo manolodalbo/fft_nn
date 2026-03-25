@@ -1,0 +1,22 @@
+# config.yaml
+
+data:
+  input_size: 28
+  num_classes: 10
+  batch_size: 64
+  num_workers: 4 # Parallel threads for data loading
+
+model:
+  type: "FNNNet" # which model to run
+  hidden_dim: 256
+  dropout: 0.1
+
+training:
+  learning_rate: 0.001
+  epochs: 20
+  weight_decay: 1e-5
+  device: "cuda" # Options: "cuda", "mps" (Mac), or "cpu"
+
+paths:
+  log_dir: "./logs"
+  checkpoint_dir: "./checkpoints"

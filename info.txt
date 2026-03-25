@@ -1,0 +1,9 @@
+Performance of models:
+15 epochs with lr=0.001
+My original model (bias applied in frequency domain, 4 layers expanding and then going back to 28): 95%
+One Linear Layer: 90%
+Three non-linear layers: 96.71%
+Fourier Net with no bias: 88.6%
+Fourier Net with 100 input linear layer for deciding: 96.5% ~basically the same to having three non-linear layers...
+Fourier Net with Just one spectral layer and then classification layer...: 95%
+Fourier Net with Just one large spectral layer and then 784 classification layer: 96%
